@@ -1,0 +1,99 @@
+# Node.js / npm / pnpm / yarn
+node_modules/
+npm-debug.log
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# Dependency directories (if you use other package managers)
+.pnpm-store/
+.jspm/
+.bower/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.*.local
+
+# Build/output folders
+dist/
+build/
+.out/
+.next/
+.nuxt/
+.vite/
+.svelte-kit/
+.astro/
+.temp/
+.tmp/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage reports
+coverage/
+.nyc_output/
+.coverage/
+
+# IDE / Editor folders
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+Dockerfile*.local
+.dockerignore
+.docker/
+
+# Database files (if you ever commit them by mistake)
+*.db
+*.sqlite
+*.sqlite3
+
+# Lock files (optional – usually you DO want to commit them!)
+# Uncomment the next lines only if you really want to ignore lock files
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Miscellaneous
+.tmp/
+temp/
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.webpack/
+.svelte-kit/
+.astro/
+.vercel/
+.netlify/
+.output/

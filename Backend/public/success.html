@@ -1,0 +1,38 @@
+<!-- File: success.html -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Payment Success</title>
+<style>
+:root{--bg:#f3fbf6;--card:#fff;--accent:#0f9d58;--muted:#6b7280}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);margin:0;padding:40px;display:flex;align-items:center;justify-content:center;height:100vh}
+.card{background:var(--card);padding:28px;border-radius:12px;box-shadow:0 6px 18px rgba(6,24,64,0.06);width:420px;text-align:center}
+h1{margin:0 0 8px;font-size:20px;color:var(--accent)}
+p{margin:0 0 18px;color:var(--muted)}
+.btn{display:inline-block;padding:12px 18px;border-radius:8px;background:#111827;color:#fff;text-decoration:none;font-weight:600;cursor:pointer;border:none}
+.receipt{margin-top:16px;padding:12px;border-radius:8px;background:#f7faf7;border:1px dashed rgba(15,157,88,0.08);text-align:left}
+.small{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main class="card">
+<h1>Payment successful 🎉</h1>
+<p>Thank you — your transaction completed successfully. Your subscription is now active.</p>
+
+
+<div class="receipt">
+<div><strong>Order:</strong> #<span id="orderId">A1B2C3</span></div>
+<div><strong>Amount:</strong> $9.99</div>
+<div class="small">Receipt emailed to you (demo@example.com)</div>
+</div>
+
+
+<div style="margin-top:16px">
+<button class="btn" onclick="location.href='index.html'">Go to dashboard</button>
+</div>
+</main>
+
+</body>
+</html>
